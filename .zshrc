@@ -176,6 +176,9 @@ function y() {
 # Fast syntax highlighting
 source /usr/share/zsh/plugins/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh
 
+# wik project
+source ~/.config/wik/dev.zsh
+
 # Starship prompt
 eval "$(starship init zsh)"
 source ~/.zsh-transient-prompt/transient-prompt.zsh-theme
